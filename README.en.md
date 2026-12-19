@@ -9,13 +9,13 @@
     </td>
     <td width="62%" align="center" valign="middle">
       <h4><samp>Just a humble <b>developer</b>.</samp></h4>
-      <sub>NAME</sub><br>
+      <sub><sub>NAME</sub></sub><br>
       <sub><samp>Lucas Moraes Rocha Spiazzi</samp></sub>
       <br>
-      <sub>LIVES IN</sub><br>
+      <sub><sub>LIVES IN</sub></sub><br>
       <sub><samp>Belo Horizonte, MG, Brazil</samp></sub>
       <br>
-      <sub>BIRTHDAY</sub><br>
+      <sub><sub>BIRTHDAY</sub></sub><br>
       <sub><samp>July 7, 2005</samp></sub>
     </td>
   </tr>
