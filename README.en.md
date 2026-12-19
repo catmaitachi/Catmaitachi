@@ -9,6 +9,7 @@
     </td>
     <td width="62%" align="center" valign="middle">
       <h2><samp>Just a humble <b>developer</b>.</samp></h2>
+      <sub><samp><a href="https://luuspz.dev">luuspz.dev</a></samp></sub>
     </td>
   </tr>
 </table>
