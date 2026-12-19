@@ -8,7 +8,7 @@
       <img src="img/retrato.png" width="100%" alt="Retrato de Lucas Spiazzi">
     </td>
     <td width="62%" align="center" valign="middle">
-      <h1><samp>Um humilde <b>desenvolvedor</b>.</samp></h1>
+      <h3><samp>Um humilde <b>desenvolvedor</b>.</samp></h3>
       <sub>NOME</sub><br>
       <samp>Lucas Moraes Rocha Spiazzi</samp>
       <br><br>
