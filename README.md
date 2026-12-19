@@ -4,15 +4,13 @@
 
 <p align="center"><sub><b>Português</b> · <a href="README.en.md">English</a></sub></p>
 
-<h3 align="center"><samp>Competências</samp></h3>
-
 <table width="100%">
   <tr>
     <td width="150" align="center" valign="middle">
       <img src="img/competencias/software.gif" width="132" align="top" alt="Ícone animado de Engenheiro de Software">
     </td>
     <td align="center" valign="middle">
-      <img src="img/vazio.gif" width="9999" height="1" align="left" alt="">
+      <img src="img/vazio.png" width="100%" height="1" alt="">
       <b><samp>Engenheiro de Software</samp></b><br>
       <sub>Boas práticas em primeiro lugar, do código à arquitetura</sub>
     </td>
