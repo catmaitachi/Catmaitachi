@@ -4,10 +4,10 @@
 
 <table width="100%">
   <tr>
-    <td width="38%" align="center">
+    <td width="38%" align="center" valign="middle">
       <img src="img/retrato.png" width="100%" alt="Portrait of Lucas Spiazzi">
     </td>
-    <td width="62%">
+    <td width="62%" align="center" valign="middle">
       <h1><samp>Just a humble <b>developer</b>.</samp></h1>
       <sub>NAME</sub><br>
       <samp>Lucas Moraes Rocha Spiazzi</samp>
