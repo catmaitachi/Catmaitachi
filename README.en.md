@@ -10,8 +10,7 @@
       <img src="img/retrato.png" width="100%" align="top" alt="Portrait of Lucas Spiazzi">
     </td>
     <td width="62%" align="center" valign="middle">
-      <h2><samp>Just a humble <b>developer</b>.</samp></h2>
-      <samp>Technology that cares<br>for <b>people</b> and the <b>planet</b>,<br>built together with <b>AI</b>.</samp>
+      <h3><samp>Technology that cares<br>for <b>people</b> and the <b>planet</b>,<br>built together with <b>AI</b>.</samp></h3>
     </td>
   </tr>
 </table>

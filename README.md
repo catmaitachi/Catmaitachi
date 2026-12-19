@@ -10,8 +10,7 @@
       <img src="img/retrato.png" width="100%" align="top" alt="Retrato de Lucas Spiazzi">
     </td>
     <td width="62%" align="center" valign="middle">
-      <h2><samp>Um humilde <b>desenvolvedor</b>.</samp></h2>
-      <samp>Tecnologia que cuida<br>das <b>pessoas</b> e do <b>planeta</b>,<br>construída junto com a <b>IA</b>.</samp>
+      <h3><samp>Tecnologia que cuida<br>das <b>pessoas</b> e do <b>planeta</b>,<br>construída junto com a <b>IA</b>.</samp></h3>
     </td>
   </tr>
 </table>
