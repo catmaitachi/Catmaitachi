@@ -11,8 +11,7 @@
     </td>
     <td width="62%" align="center" valign="middle">
       <h2><samp>Um humilde <b>desenvolvedor</b>.</samp></h2>
-      <sub><samp>PROPÓSITO</samp></sub><br>
-      <samp>Tecnologia que cuida das <b>pessoas</b> e do <b>planeta</b>, construída junto com a <b>IA</b>.</samp>
+      <samp>Tecnologia que cuida<br>das <b>pessoas</b> e do <b>planeta</b>,<br>construída junto com a <b>IA</b>.</samp>
     </td>
   </tr>
 </table>
