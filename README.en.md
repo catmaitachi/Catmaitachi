@@ -5,7 +5,7 @@
 <table width="100%">
   <tr>
     <td width="38%" align="center" valign="middle">
-      <img src="img/retrato.png" width="100%" alt="Portrait of Lucas Spiazzi">
+      <img src="img/retrato.png" width="100%" align="top" alt="Portrait of Lucas Spiazzi">
     </td>
     <td width="62%" align="center" valign="middle">
       <h2><samp>Just a humble <b>developer</b>.</samp></h2>
