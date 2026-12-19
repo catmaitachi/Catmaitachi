@@ -10,6 +10,7 @@
       <img src="img/retrato.png" width="100%" align="top" alt="Retrato de Lucas Spiazzi">
     </td>
     <td width="62%" align="center" valign="middle">
+      <img src="img/vazio.png" width="100%" height="1" alt="">
       <h3><samp>Tecnologia que cuida<br>das <b>pessoas</b> e do <b>planeta</b>,<br>construída junto com a <b>IA</b>.</samp></h3>
     </td>
   </tr>
