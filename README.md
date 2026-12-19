@@ -8,15 +8,15 @@
       <img src="img/retrato.png" width="100%" alt="Retrato de Lucas Spiazzi">
     </td>
     <td width="62%" align="center" valign="middle">
-      <h3><samp>Um humilde <b>desenvolvedor</b>.</samp></h3>
+      <h4><samp>Um humilde <b>desenvolvedor</b>.</samp></h4>
       <sub>NOME</sub><br>
-      <samp>Lucas Moraes Rocha Spiazzi</samp>
-      <br><br>
+      <sub><samp>Lucas Moraes Rocha Spiazzi</samp></sub>
+      <br>
       <sub>RESIDÊNCIA</sub><br>
-      <samp>Belo Horizonte, MG, Brasil</samp>
-      <br><br>
+      <sub><samp>Belo Horizonte, MG, Brasil</samp></sub>
+      <br>
       <sub>ANIVERSÁRIO</sub><br>
-      <samp>7 Jul, 2005</samp>
+      <sub><samp>7 Jul, 2005</samp></sub>
     </td>
   </tr>
 </table>
