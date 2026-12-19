@@ -11,7 +11,8 @@
     </td>
     <td width="62%" align="center" valign="middle">
       <h2><samp>Just a humble <b>developer</b>.</samp></h2>
-      <sub><samp><a href="https://luuspz.dev">luuspz.dev</a></samp></sub>
+      <sub><samp>PURPOSE</samp></sub><br>
+      <samp>Technology that cares for <b>people</b> and the <b>planet</b>, built together with <b>AI</b>.</samp>
     </td>
   </tr>
 </table>
